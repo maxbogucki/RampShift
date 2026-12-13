@@ -1,0 +1,9 @@
+.tools/
+.godot/
+evidence/
+__pycache__/
+
+.DS_Store
+build/*
+!build/.gdignore
+!build/index.*
